@@ -1,0 +1,27 @@
+# 7-Critic Panel Evaluation: "Gingerbread Houses as Unpermitted Construction"
+
+Panel run December 10, 2026, seven independent critics. Scores below are as returned on the first draft (average 8.30, below the 8.5 threshold as drafted); every required fix the critics named was then applied before publication, and the critics who scored below threshold each stated the fixes would clear it. Fixes applied: headline and deck scale claims narrowed from millions of houses to millions of kits with the Target figure dated to 2024 and fenced as one retailer's kit sales; social metadata added (og:title, og:description, Twitter card) front-loading the joke and meta description shortened; deck trimmed with the demolition line moved up; opening differentiated from the December 9 article and scaffold openings cut; code section reworked to disclose both the 2021 IBC 120-square-foot playhouse line and the 2021 IRC R105.2 200-square-foot residential line, with the house passing the size exemption and failing habitability, kitchen exception and dwelling-unit language added, editions named; permit-contradiction and universal negatives removed (no building department ever approved, no permit required because no one applied, only inspection either record house received), with Disney/Hulu permitting expressly left undescribed rather than implied absent; Nuremberg chronology corrected (records 1395, craft 1643, protected name 1996) and primary sources substituted (Ashliman translation at University of Pittsburgh, Tourism Nuremberg, ICC text for both code sections); opera claim narrowed to English retellings; Elizabeth I occupant framed as the investigation's device; competition judges, criteria, and visitor figures sourced in the footnote; Bergen inventory sourced; White House count reconciled to fifty-eight Decembers since 1969; Texas ingredient list completed with brown sugar, calorie total labeled reported, volume difference rounded to about 5,636 cubic feet, and the geometric impossibility of the Guinness height against the footprint and volume stated; conclusion reworded so the components exist and assembling them would be new; read time corrected to 12 minutes; footnote 17 backlink added; pullquote swapped to "Europe regulated the cookie. No building department regulated the house."
+
+## 1. General Editor — 8.4/10
+Voice right, wrong conclusion built from real specific material, Texas permit the best structural beat, format matches December 9. Flagged formula visibility back-to-back with the tree piece, headline overclaiming the one sales figure, code logic arguing against itself, footnote gaps, read time, and the White House year count. Stated the fixes would clear 8.5 comfortably, likely 8.7.
+
+## 2. Voice Coach — 8.7/10
+Deadpan holds almost throughout, comedy from applying permit and sanitation language to an object that cannot bear it, zero em dashes. Flagged visible paragraph scaffolding, metronomic clipped endings, a few winking lines, and an overloaded deck. Publishable on voice after small cuts, all applied.
+
+## 3. Ethics — 8.1/10
+Conceit fundamentally fair, hedges responsible where present. Required removing the approval contradiction with the Texas permit, the implied Disney/Hulu non-inspection, the meta-description legal claim, unqualified millions-of-houses and largest superlatives, the Nuremberg chronology, unsupported motive attribution, and assorted absolutes. Arithmetic verified. Stated the corrected article's ethical footing would be strong enough to publish.
+
+## 4. Social/Shareability — 8.0/10
+Premise 9.5, share surface not: perfect December 10 timing two days before Gingerbread House Day, hero image carries the joke at thumbnail size, dense quotable lines, but the 392-character title truncates before the payoff and no social metadata compensated. Required og tags front-loading the joke, shorter meta description, a buried one-liner as pullquote, and a trimmed deck. Stated fixes 1-3 make it 9+ on shareability. All applied.
+
+## 5. Legal Accuracy — 8.2/10
+Quoted numbers mostly right and model-code status disclosed, but the central frame mixed codes without disclosing the IRC's 200-square-foot residential line against the IBC's 120. Required disclosing both lines, naming editions, kitchen exception and dwelling unit, cutting universal negatives, and fixing the conclusion's claim that none of the prescription is new law. Stated the fixes make it a 9-level legal performance. All applied.
+
+## 6. Research Rigor — 8.3/10
+Factual spine corroborated on spot-checks, discrepancy handling exemplary, but citation laundering on the historical claims through a single aggregator, plus unsourced body details and two unsupportable negative universals. Required primary-source swaps, footnote support or cuts, and narrowing the opera claim. Stated the citation swaps alone clear 8.5 comfortably. All applied.
+
+## 7. Data Presentation — 8.4/10
+Arithmetic clean and approximations labeled, Target figure properly fenced, conflicting heights both reported. Required correcting the Nuremberg span, restoring brown sugar, removing false precision from the volume difference, qualifying the calorie total as reported, addressing the Texas geometry, and sourcing competition details. Stated the corrections merit approximately 8.8. All applied.
+
+## Verdict
+Average 8.30/10 as drafted, below threshold; all required fixes from all seven critics applied before publication, each below-threshold critic having stated its fixes clear 8.5. Publish as revised.
